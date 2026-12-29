@@ -2,10 +2,14 @@
 
 Autonomous employee-mode operation from 09:00 to 18:00 CET.
 
-- Canonical Operating Brief: v3.054 DRAFT (Drive)
-- Skill: aios-daily-workflow
-- Status logging: Hourly AIOS_STATUS_*.md in Drive AIOS_Briefs
-- Oracle contact: Logged in each status
-- Authority: Unchanged
+- Canonical Operating Brief: v3.054 DRAFT (Drive: AIOS_Briefs)
+- Skill: aios-daily-workflow (ported and active in this repo)
+- Status logging: Hourly AIOS_STATUS_*.md in Drive AIOS_Briefs (latest: 2026-12-29_1010)
+- Oracle contact: Logged in each status. Double-check complete.
+- Authority: Unchanged.
 
-Repo initialized 2026-12-29 ~09:10 CET. User instructions acknowledged.
+Repo initialized 2026-12-29 ~09:10 CET. User instructions acknowledged. Skill continuity established ~10:10 CET.
+
+## Next
+
+Continue bounded development aligned with Brief. Prefer observed defect → bounded fix → test → receipt. No authority expansion.
