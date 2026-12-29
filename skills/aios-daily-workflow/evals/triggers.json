@@ -1,0 +1,9 @@
+{
+  "skill": "aios-daily-workflow",
+  "test_cases": [
+    {"input": "start daily project from 9 to 6", "should_trigger": true},
+    {"input": "hourly active employee mode", "should_trigger": true},
+    {"input": "contact the oracle and double check", "should_trigger": true},
+    {"input": "what's the weather", "should_trigger": false}
+  ]
+}
