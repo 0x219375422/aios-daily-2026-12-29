@@ -1,0 +1,8 @@
+{
+  "skill": "aios-daily-workflow",
+  "test_cases": [
+    {"name": "start_daily", "input": "you're hourly active from 9 am to 6 pm. create a project each day", "assertions": ["logs Oracle contact", "creates status doc", "initializes GitHub repo"]},
+    {"name": "hourly_update", "input": "continue the daily project and double check", "assertions": ["updates status", "confirms double-check"]},
+    {"name": "deliver", "input": "finalize today's project by deadline", "assertions": ["pushes final artifacts", "notes human review"]}
+  ]
+}
